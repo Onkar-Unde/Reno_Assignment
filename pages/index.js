@@ -168,12 +168,9 @@ export default function Home() {
 
               </h2>
 
-              <p className="mt-3 text-gray-500 text-lg">
-
-                Click "Add Notice" to create your first notice.
-
-              </p>
-
+              <p>
+Click &quot;Add Notice&quot; to create your first notice.
+</p>
             </div>
 
           ) : (
